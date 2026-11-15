@@ -58,9 +58,7 @@ setopt APPEND_HISTORY         # multiple sessions append to same history file (r
 setopt EXTENDED_HISTORY       # changes the history file format from simple command lines to a structured format with metadata
 setopt INC_APPEND_HISTORY     # append commands immediately
 setopt HIST_IGNORE_ALL_DUPS   # when adding a new entry delete older duplicates
-setopt HIST_IGNORE_DUPS       # don't add a new entry if it's an immediate duplicate
 setopt HIST_IGNORE_SPACE      # prevents commands prefixed with a space from being saved to the history
-setopt HIST_EXPIRE_DUPS_FIRST # expire duplicate entries first when the history list needs to be trimmed
 setopt HIST_VERIFY            # prevents immediate execution when using history expansion (!! and !$)
 setopt HIST_REDUCE_BLANKS     # automatically removes superfluous whitespace
 setopt HIST_FIND_NO_DUPS      # prevents the display of duplicate history entries
