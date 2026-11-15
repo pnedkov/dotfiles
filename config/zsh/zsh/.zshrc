@@ -350,8 +350,8 @@ unset _file
 
 # Load after tools and local widgets, with syntax highlighting last.
 zsh_plugins=(
-  zsh-autosuggestions
-  zsh-syntax-highlighting
+  zsh-autosuggestions/zsh-autosuggestions.zsh
+  zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 )
 
 case 1 in
@@ -363,7 +363,7 @@ esac
 
 if [[ -n $plugin_dir ]]; then
   for plugin in $zsh_plugins; do
-    plugin_file="$plugin_dir/$plugin/$plugin.zsh"
+    plugin_file="$plugin_dir/$plugin"
     [[ -r $plugin_file ]] && source "$plugin_file"
   done
 fi
