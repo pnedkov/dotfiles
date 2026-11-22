@@ -180,7 +180,7 @@ unset git_compl_file docker_compl_file kubectl_compl_file terraform_compl_file
 ip4() {
   if type -P ip >/dev/null; then
     command ip -o -4 -color=never address show |
-      awk '$3 == "inet" { printf "%-12s %s\n", $2, $4 }'
+      awk '$3 == "inet" { printf "%-16s %s\n", $2, $4 }'
     return "$(( PIPESTATUS[1] ? PIPESTATUS[1] : PIPESTATUS[0] ))"
   elif type -P ifconfig >/dev/null; then
     command ifconfig | awk '
@@ -206,7 +206,7 @@ ip4() {
       $1 == "inet" {
         for (i = 3; i < NF; i++) {
           if ($i == "netmask") {
-            printf "%-12s %s/%d\n", iface, $2, prefix_length($(i + 1))
+            printf "%-16s %s/%d\n", iface, $2, prefix_length($(i + 1))
             break
           }
         }
@@ -223,7 +223,7 @@ ip4() {
 ip6() {
   if type -P ip >/dev/null; then
     command ip -o -6 -color=never address show |
-      awk '$3 == "inet6" { printf "%-12s %s\n", $2, $4 }'
+      awk '$3 == "inet6" { printf "%-16s %s\n", $2, $4 }'
     return "$(( PIPESTATUS[1] ? PIPESTATUS[1] : PIPESTATUS[0] ))"
   elif type -P ifconfig >/dev/null; then
     command ifconfig | awk '
@@ -236,7 +236,7 @@ ip6() {
         sub(/%.*/, "", address)
         for (i = 3; i < NF; i++) {
           if ($i == "prefixlen") {
-            printf "%-12s %s/%d\n", iface, address, $(i + 1)
+            printf "%-16s %s/%d\n", iface, address, $(i + 1)
             break
           }
         }
