@@ -116,6 +116,7 @@
 
 	s = status -s
 	sb = status -s -b
+	sbu = status -s -b -u
 
 	sa = stash apply
 	sc = stash clear
