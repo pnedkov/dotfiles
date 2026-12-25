@@ -13,6 +13,12 @@ rex.bind("ctrl+space>c", "client.tab.new")
 rex.bind("ctrl+space>shift+\\", "pane.split", { direction = "right" })
 rex.bind("ctrl+space>-", "pane.split", { direction = "down" })
 
+-- Zoom pane
+rex.bind("ctrl+space>z", "pane.zoom")
+
+-- Move pane to a new tab
+rex.bind("ctrl+space>shift+1", "pane.move_to_new_tab")
+
 -- Resize panes with Shift and arrows
 rex.bind("shift+left", "pane.resize", { amount = 5, direction = "left" })
 rex.bind("shift+right", "pane.resize", { amount = 5, direction = "right" })
