@@ -16,6 +16,9 @@ rex.bind("ctrl+space>-", "pane.split", { direction = "down" })
 -- Zoom pane
 rex.bind("ctrl+space>z", "pane.zoom")
 
+-- Balance pane sizes
+rex.bind("ctrl+space>=", "pane.balance")
+
 -- Move pane to a new tab
 rex.bind("ctrl+space>shift+1", "pane.move_to_new_tab")
 
