@@ -8,6 +8,9 @@ rex.bind("ctrl+space>e", "pane.send_key", { key = "ctrl+e" })
 -- Reload config file
 rex.bind("ctrl+space>r", "client.config.reload")
 
+-- Rename session
+rex.bind("ctrl+space>shift+4", "session.rename")
+
 -- Create a tab or split the current pane
 rex.bind("ctrl+space>c", "client.tab.new")
 rex.bind("ctrl+space>shift+\\", "pane.split", { direction = "right" })
