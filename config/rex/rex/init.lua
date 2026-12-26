@@ -11,6 +11,10 @@ rex.bind("ctrl+space>r", "client.config.reload")
 -- Rename session
 rex.bind("ctrl+space>shift+4", "session.rename")
 
+-- Switch sessions with Command and brackets
+rex.bind("cmd+[", "session.previous")
+rex.bind("cmd+]", "session.next")
+
 -- Create a tab or split the current pane
 rex.bind("ctrl+space>c", "client.tab.new")
 rex.bind("ctrl+space>shift+\\", "pane.split", { direction = "right" })
@@ -37,9 +41,9 @@ rex.bind("alt+right", "pane.focus", { direction = "right" })
 rex.bind("alt+up", "pane.focus", { direction = "up" })
 rex.bind("alt+down", "pane.focus", { direction = "down" })
 
--- Switch tabs
-rex.bind("alt+[", "client.tab.previous")
-rex.bind("alt+]", "client.tab.next")
+-- Switch tabs with Command and arrows
+rex.bind("cmd+left", "client.tab.previous")
+rex.bind("cmd+right", "client.tab.next")
 
 -- Switch tabs with Alt/Meta and number
 rex.bind("alt+1", "client.tab.goto", { index = 1 })
